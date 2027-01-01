@@ -1,22 +1,12 @@
+/* All the English text of the site. The French text is in fr/content.js, with the same structure */
 window.CONTENT = {
  "SITE": {
   "name": "Antoine Bernard",
   "mark": "A<em>b</em>",
-  "skills": [
-   "Due diligence",
-   "Financial modeling",
-   "Data modeling",
-   "Go-to-market",
-   "Strategy",
-   "Venture Capital",
-   "Sustainability",
-   "B2B SaaS"
-  ],
   "buildsIntro": "I rethink how work is organized, then design the systems for it.",
-  "aboutCard": "CV &amp; contact",
   "links": [
    {
-    "label": "Download CV (PDF)",
+    "label": "Download CV",
     "url": "Antoine_Bernard_CV.pdf"
    },
    {
@@ -31,7 +21,31 @@ window.CONTENT = {
     "label": "Press",
     "url": "https://onoris-journal.com/finance/antoine-bernard-ardian-etudiant/"
    }
-  ]
+  ],
+  "now": {
+   "name": "Alice &amp; Bob",
+   "head": "AI Transformation, quantum computing"
+  }
+ },
+ "UI": {
+  "locale": "en-GB",
+  "about": "About",
+  "home": "Home",
+  "menu": "Main",
+  "open": "Open the menu",
+  "close": "Close the menu",
+  "back": "Back to all categories",
+  "builtAt": "Built at ",
+  "map": "My builds, by category",
+  "build": "build",
+  "personal": "Personal project",
+  "allBuilds": "All builds",
+  "openAll": "Open all",
+  "closeAll": "Close all",
+  "lang": "Language",
+  "detailAll": "All # builds in detail",
+  "detail": "# builds in detail",
+  "detailOne": "The build in detail"
  },
  "GROUPS": {
   "exp": {
@@ -47,516 +61,643 @@ window.CONTENT = {
    "noun": "build"
   }
  },
- "ITEMS": [
-  {
-   "id": "alicebob",
-   "group": "exp",
-   "year": "2026",
-   "country": "Paris, FR",
-   "link": "https://alice-bob.com",
-   "name": "Alice &amp; Bob",
-   "head": "AI Transformation, quantum computing",
-   "img": "alicebob.jpg"
-  },
-  {
-   "id": "hiinov",
-   "group": "exp",
-   "skills": [
-    "diligence",
-    "modeling",
-    "building",
-    "strategy"
-   ],
-   "year": "2026",
-   "color": "#c2143b",
-   "country": "Paris, FR",
-   "link": "https://hiinov.com",
-   "name": "Hi Inov Dentressangle",
-   "kind": "Professional experience",
-   "head": "Venture capital, B2B SaaS.",
-   "img": "img/hiinov.jpg",
-   "tag": "6 mo",
-   "lab": "What I did",
-   "bullets": [
-    "Sourced and evaluated Seed to Series B startups across high-growth sectors",
-    "Conducted early-stage due diligence on market, traction, founder",
-    "Prepared investment memos to support B2B SaaS investment decisions",
-    "Built AI automation tools for operational efficiency: news aggregator, opportunity analyzer, CRM connector"
-   ],
-   "stack": "Apps Script &middot; Claude Cowork &middot; Gems",
-   "subs": [
-    "actionable",
-    "jupus",
-    "cognyx",
-    "aiblox"
-   ]
-  },
-  {
-   "id": "probono",
-   "group": "exp",
-   "year": "2026",
-   "name": "Pro bono",
-   "head": "AI systems for people who work without a tech team",
-   "img": "probono.svg",
-   "bullets": [
-    "Designed a booking agent for the band AH!, so that the musicians can keep track of their concerts by describing each call",
-    "Set up a Claude workspace for an architect who works alone, and teach her to design her own processes"
-   ],
-   "builds": [
-    "ahconcert",
-    "atelier"
-   ]
-  },
-  {
-   "id": "ardian",
-   "group": "exp",
-   "skills": [
-    "diligence",
-    "data"
-   ],
-   "year": "2025",
-   "color": "#db4536",
-   "country": "Paris, FR",
-   "link": "https://www.ardian.com",
-   "name": "Ardian",
-   "kind": "Professional experience",
-   "head": "Private equity.",
-   "tag": "6 mo",
-   "lab": "What I did",
-   "img": "img/ardian.jpg",
-   "bullets": [
-    "Conducted ESG due diligence, market research and portfolio strategy analysis",
-    "Supported portfolio monitoring, KPI tracking and ESG reporting (SFDR, PAI)",
-    "Produced executive summaries from monthly COMEX-level ESG meetings",
-    "Partnered with investment teams on 5 deals across financial, operational and sustainability levers"
-   ],
-   "stack": "",
-   "more": {
-    "label": "My interview about it in Onoris Journal"
+ "LINES": {
+  "exp": [
+   {
+    "title": "Work",
+    "lines": [
+     {
+      "id": "alicebob",
+      "key": "AI transformation",
+      "org": "Alice &amp; Bob",
+      "role": "Associate",
+      "city": "Paris",
+      "country": "France",
+      "when": "2026",
+      "logo": [
+       "alicebob.svg",
+       38
+      ],
+      "facts": [
+       [
+        "Sector",
+        [
+         "Quantum computing"
+        ]
+       ],
+       [
+        "What I do",
+        [
+         "Rethink <b>how teams work</b>, then design the <b>processes and AI systems</b> for it",
+         "One example: redesigned the <b>hiring process</b>, from the decision to hire to the budget, and connected the Excel files that HR and finance use for it"
+        ]
+       ],
+       [
+        "Build",
+        [
+         {
+          "to": "hiring"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "hiinov",
+      "key": "Venture capital",
+      "org": "Hi Inov Dentressangle",
+      "role": "Analyst",
+      "city": "Paris",
+      "country": "France",
+      "when": "2026",
+      "logo": [
+       "hiinov.png",
+       65
+      ],
+      "facts": [
+       [
+        "Sector",
+        [
+         "B2B SaaS"
+        ]
+       ],
+       [
+        "What I did",
+        [
+         "Sourced and evaluated <b>Seed to Series B startups</b> across high-growth sectors",
+         "Conducted early-stage <b>due diligence</b> on market, traction, founder",
+         "Prepared <b>investment memos</b> to support B2B SaaS investment decisions",
+         "Built <b>AI automation tools</b> for operational efficiency: news aggregator, opportunity analyzer, CRM connector"
+        ]
+       ],
+       [
+        "Tools",
+        [
+         "Apps Script, Claude Cowork, Gems"
+        ]
+       ],
+       [
+        "My theses",
+        [
+         {
+          "thesis": "actionable"
+         },
+         {
+          "thesis": "jupus"
+         },
+         {
+          "thesis": "cognyx"
+         },
+         {
+          "thesis": "aiblox"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "ardian",
+      "key": "Private equity",
+      "org": "Ardian",
+      "role": "Data analyst",
+      "city": "Paris",
+      "country": "France",
+      "when": "2025",
+      "logo": [
+       "ardian.svg",
+       86
+      ],
+      "facts": [
+       [
+        "What I did",
+        [
+         "Conducted <b>ESG due diligence</b>, market research and portfolio strategy analysis",
+         "Supported <b>portfolio monitoring</b>, KPI tracking and ESG reporting (SFDR, PAI)",
+         "Produced <b>executive summaries</b> from monthly COMEX-level ESG meetings",
+         "Partnered with investment teams on <b>5 deals</b> across financial, operational and sustainability levers"
+        ]
+       ],
+       [
+        "Press",
+        [
+         {
+          "url": "https://onoris-journal.com/finance/antoine-bernard-ardian-etudiant/",
+          "label": "My interview in Onoris Journal"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "voltus",
+      "key": "Go-to-market",
+      "org": "Voltus",
+      "role": "Data analyst intern",
+      "city": "Boston",
+      "country": "United States",
+      "when": "2024",
+      "logo": [
+       "voltus.svg",
+       43
+      ],
+      "facts": [
+       [
+        "Sector",
+        [
+         "Cleantech"
+        ]
+       ],
+       [
+        "What I did",
+        [
+         "Built <b>GTM strategy tools</b> and analyzed sales and lead datasets to improve US market penetration",
+         "Collaborated on the architecture and quality review of the <b>Salesforce CRM</b> (Ironclad), helping save <b>$15M</b> through improved accuracy and scale efficiency",
+         "Built datasets of <b>carbon-intensive industrial sites</b> for the Meta Carbon Program"
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "netimpact",
+      "key": "Strategy",
+      "org": "Net Impact",
+      "role": "Consulting intern",
+      "city": "Montreal",
+      "country": "Canada",
+      "when": "2023",
+      "logo": [
+       "netimpact.png",
+       42
+      ],
+      "facts": [
+       [
+        "Sector",
+        [
+         "Sustainability non-profit"
+        ]
+       ],
+       [
+        "What I did",
+        [
+         "Developed a comprehensive <b>strategy and growth plan</b> to avoid negative cash flow at year N+1",
+         "Presented insights to the <b>board</b> and led the implementation of the strategy"
+        ]
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Pro bono and leadership",
+    "lines": [
+     {
+      "id": "probono",
+      "key": "AI systems",
+      "org": "Pro bono",
+      "role": "Volunteer",
+      "when": "2026",
+      "logo": [
+       "claude.svg",
+       41
+      ],
+      "facts": [
+       [
+        "For",
+        [
+         "People without a tech team"
+        ]
+       ],
+       [
+        "What I did",
+        [
+         "Designed a <b>booking agent</b> for the band AH!, so that the musicians can keep track of their concerts by describing each call",
+         "Set up a <b>Claude workspace</b> for an architect who works alone, and teach her to design her own processes"
+        ]
+       ],
+       [
+        "Builds",
+        [
+         {
+          "to": "ahconcert"
+         },
+         {
+          "to": "atelier"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "europarl",
+      "key": "Economic policy",
+      "org": "European Parliament",
+      "role": "Rapporteur, ECON committee",
+      "city": "Brussels",
+      "country": "Belgium",
+      "when": "2025",
+      "logo": [
+       "europarl.svg",
+       52
+      ],
+      "facts": [
+       [
+        "Format",
+        [
+         "Mock session"
+        ]
+       ],
+       [
+        "What I did",
+        [
+         "As ECON committee rapporteur, drafted and defended the committee's <b>economic resolution</b>, voted through and transmitted to Roberta Metsola"
+        ]
+       ],
+       [
+        "Resolutions",
+        [
+         {
+          "thesis": "europarlres",
+          "name": "The resolutions I wrote",
+          "img": "img/europarl.jpg",
+          "alt": "Antoine at the lectern of the European Parliament"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "nextstep",
+      "key": "Podcasting",
+      "org": "TheNEXTStep",
+      "role": "Podcast host",
+      "city": "Paris and Berlin",
+      "country": "France and Germany",
+      "when": "2024-25",
+      "logo": [
+       "nextstep.png",
+       64
+      ],
+      "facts": [
+       [
+        "What I did",
+        [
+         "Hosted several episodes of the <b>ESCP Business School podcast</b>"
+        ]
+       ]
+      ]
+     }
+    ]
    }
+  ],
+  "edu": [
+   {
+    "title": "",
+    "lines": [
+     {
+      "id": "escp",
+      "key": "Master in Management",
+      "org": "ESCP Business School",
+      "ctx": "Applied Data Science",
+      "city": "Berlin and Paris",
+      "country": "Germany and France",
+      "logo": [
+       "escp.svg",
+       76
+      ],
+      "facts": [
+       [
+        "Program",
+        [
+         "Programme Grande École"
+        ]
+       ],
+       [
+        "Results",
+        [
+         "<b>GMAT 700</b> (top 14%)",
+         "<b>GPA 3.7/4</b>"
+        ]
+       ],
+       [
+        "Role",
+        [
+         "<b>Class Representative</b>, Master 1 cohort"
+        ]
+       ],
+       [
+        "Project",
+        [
+         {
+          "thesis": "adsproject"
+         }
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "concordia",
+      "key": "Bachelor of Commerce",
+      "org": "Concordia University",
+      "ctx": "Finance",
+      "city": "Montreal",
+      "country": "Canada",
+      "logo": [
+       "concordia.svg",
+       84
+      ],
+      "facts": [
+       [
+        "School",
+        [
+         "John Molson School of Business"
+        ]
+       ],
+       [
+        "Focus",
+        [
+         "<b>Financial Engineering</b>"
+        ]
+       ],
+       [
+        "Courses",
+        [
+         "Quantitative, technical, fundamental and qualitative analysis"
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "smu",
+      "key": "Exchange program",
+      "org": "Singapore Management University",
+      "ctx": "Banking and Finance",
+      "city": "Singapore",
+      "logo": [
+       "smu.svg",
+       78
+      ],
+      "facts": [
+       [
+        "School",
+        [
+         "Lee Kong Chian School of Business"
+        ]
+       ],
+       [
+        "Courses",
+        [
+         "Advanced <b>portfolio management</b>",
+         "<b>Derivative securities</b>",
+         "<b>Corporate strategy</b>"
+        ]
+       ]
+      ]
+     },
+     {
+      "id": "melizan",
+      "key": "French Baccalauréat",
+      "org": "Lycée Paul Mélizan",
+      "ctx": "Economics and Social Sciences",
+      "city": "Marseille",
+      "country": "France",
+      "logo": [
+       "melizan.png",
+       104
+      ],
+      "facts": [
+       [
+        "Results",
+        [
+         "<b>Highest Honors</b>"
+        ]
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "AREAS": [
+  {
+   "id": "knowledge",
+   "name": "Knowledge management",
+   "tips": [
+    "memory",
+    "atelier",
+    "brief",
+    "learnsys"
+   ],
+   "thesis": "Most of what is decided in a week is spread over conversations, and people then spend time finding it again or deciding it twice. I think each fact should have one home, and that reading and updating it should be part of the way we work. The same applies to what I read and learn."
   },
   {
-   "id": "voltus",
-   "group": "exp",
-   "skills": [
-    "data",
-    "gtm"
+   "id": "people",
+   "name": "People management",
+   "tips": [
+    "hiring"
    ],
-   "year": "2023-24",
-   "color": "#2e7d32",
-   "country": "Boston, USA",
-   "link": "https://www.voltus.co",
-   "name": "Voltus",
-   "kind": "Professional experience",
-   "head": "GTM at a cleantech scale-up.",
-   "tag": "6 mo",
-   "lab": "What I did",
-   "img": "img/voltus.jpg",
-   "bullets": [
-    "Built GTM strategy tools and analyzed sales and lead datasets to improve US market penetration",
-    "Collaborated on the architecture and quality review of the Salesforce CRM (Ironclad), helping save $15M through improved accuracy and scale efficiency",
-    "Built datasets of carbon-intensive industrial sites for the Meta Carbon Program"
-   ],
-   "stack": ""
+   "thesis": "Hiring someone runs through several steps: deciding to hire, defining the role, the missions and the salary, then planning the pay and the budget with finance. I think these steps should be designed as one process, from the decision to the budget."
   },
   {
-   "id": "netimpact",
-   "group": "exp",
-   "skills": [
-    "gtm",
-    "strategy"
+   "id": "sales",
+   "name": "Sales management",
+   "tips": [
+    "floodmarket",
+    "ahconcert"
    ],
-   "year": "2023",
-   "color": "#0e8f8f",
-   "country": "Montreal, CA",
-   "link": "https://www.netimpact.org",
-   "name": "Net Impact",
-   "kind": "Professional experience",
-   "head": "Strategy at a sustainability non-profit.",
-   "tag": "6 mo",
-   "lab": "What I did",
-   "img": "img/netimpact.jpg",
-   "bullets": [
-    "Developed a comprehensive strategy and growth plan to avoid negative cash flow at year N+1",
-    "Presented insights to the board and led the implementation of the strategy"
-   ],
-   "stack": ""
+   "thesis": "Sales teams have more leads than they can handle, and sorting them by hand uses up the time meant for the good ones. I think the first sort should follow written criteria that a system applies every time. A person then decides who to call."
   },
   {
-   "id": "europarl",
-   "group": "exp",
-   "skills": [
-    "comm"
+   "id": "deals",
+   "name": "Deal flow management",
+   "tips": [
+    "dealflow",
+    "oppanalyzer"
    ],
-   "year": "2025",
-   "color": "#003399",
-   "country": "Brussels, BE",
-   "link": "https://www.europarl.europa.eu/portal/en",
-   "name": "European Parliament",
-   "kind": "Leadership",
-   "head": "Rapporteur, ECON committee.",
-   "lab": "What I did",
-   "img": "img/europarl.jpg",
-   "bullets": [
-    "As ECON committee rapporteur, drafted and defended the committee's economic resolution, voted through and transmitted to Roberta Metsola"
-   ],
-   "subs": [
-    "europarlres"
-   ],
-   "subsLab": "The resolutions I wrote",
-   "stack": ""
+   "thesis": "A fund receives far more deals than it invests in, and logging and sorting them by hand uses up the time meant for founders. I think the first sort should follow the fund's written criteria. A person then makes the decision."
   },
   {
-   "id": "nextstep",
-   "group": "exp",
-   "skills": [
-    "comm"
+   "id": "reporting",
+   "name": "Reporting",
+   "tips": [
+    "finreport",
+    "esglp"
    ],
-   "year": "2024-25",
-   "color": "#e84393",
-   "country": "Paris / Berlin",
-   "name": "TheNEXTStep",
-   "kind": "Leadership",
-   "head": "Podcast host, ESCP.",
-   "lab": "What I did",
-   "bullets": [
-    "Hosted several episodes of the ESCP Business School podcast",
-    "Crafted engaging narratives and facilitated dynamic discussions"
-   ],
-   "stack": "",
-   "img": "nextstep.jpg"
+   "thesis": "A lot of reporting work is the same information copied from one format into another: company accounts into a portfolio view, ESG data into the template of each investor. I think this work should be designed once, then run by itself."
   },
+  {
+   "id": "content",
+   "name": "Content marketing",
+   "tips": [
+    "pressroom"
+   ],
+   "thesis": "Posting regularly takes small efforts that are easy to put off, like adapting a text to each platform. I let a system do the research and the adapting, so I only need to have something to say."
+  }
+ ],
+ "ITEMS": [
   {
    "id": "garre",
    "group": "proj",
-   "skills": [
-    "building"
-   ],
    "year": "2026",
-   "color": "#f5e907",
-   "country": "Personal",
-   "live": true,
    "name": "Garr.e",
-   "kind": "Project",
    "head": "A stripped-down social network.",
-   "lab": "What it is",
    "img": "img/garre.jpg",
    "body": "<p>Keeping up with people gets harder once everyone moves to different cities. But staying in touch takes effort, and the friends you don't run into just slowly fall off your radar.</p><p>Garr.e is a social network cut down to the essentials. One card per person, a globe showing where each of them is, and a button to send a quick wave when someone comes to mind. No feed, no posts, no algorithm.</p>",
-   "stack": "Cloudflare Workers, Supabase, Claude",
-   "open": ""
+   "stack": "Cloudflare Workers, Supabase, Claude"
   },
   {
    "id": "brief",
    "group": "proj",
-   "skills": [
-    "building"
-   ],
    "year": "2026",
-   "color": "#1a3fb0",
-   "country": "Live",
-   "link": "https://antoinebernzrd.github.io/morning-brief/",
-   "live": true,
    "name": "Morning Brief",
-   "kind": "Project",
-   "head": "A news dashboard, no algorithm.",
-   "tag": "LIVE",
-   "lab": "What it is",
+   "head": "One story, several sources.",
    "img": "img/brief.jpg",
-   "body": "<p>Staying informed matters, but the news apps make it harder than it should be. They show the same few topics on repeat, bury them in notifications, and lean on AI summaries, so you skim headlines and feel informed without reading anything.</p><p>Morning Brief is a simple dashboard that pulls real articles from a range of sources and shows several on the same topic. No AI, no feed, no ranking. You read the actual pieces and make up your own mind.</p>",
-   "stack": ""
+   "body": "<p>Staying informed matters, but the news apps make it harder than it should be. They show the same few topics on repeat, bury them in notifications, and lean on AI summaries, so you skim headlines and feel informed without reading anything.</p><p>Morning Brief is a simple dashboard that pulls real articles from a range of sources and groups them by story, so you can compare how each one covers it. AI writes the headline of each group. You read the actual pieces and make up your own mind.</p>",
+   "stack": "",
+   "link": "https://antoinebernzrd.github.io/morning-brief/"
   },
   {
    "id": "pressroom",
    "group": "proj",
-   "skills": [
-    "building"
-   ],
    "year": "2026",
-   "color": "#009434",
-   "country": "Personal",
    "name": "Press Room",
-   "kind": "Project",
    "head": "An agent that writes platform-ready posts.",
-   "lab": "What it is",
    "img": "img/pressroom.jpg",
    "body": "<p>Posting well means writing for each platform, since a LinkedIn post, a tweet and a Reddit post all read differently. But writing the same idea three ways takes time, and tools like ChatGPT skip the research and make up facts.</p><p>Press Room is an agent that turns a topic or a rough draft into three ready-to-post versions in my own voice. It first checks three sources, full news articles, live Reddit threads, and a Notion folder of posts I've saved, then writes each version to fit its platform, with a rule against inventing anything.</p>",
-   "stack": "n8n (self-hosted), Telegram, GPT-4o, Jina.ai, Notion, Google News, Reddit",
-   "open": ""
+   "stack": "n8n (self-hosted), Telegram, GPT-4o, Jina.ai, Notion, Google News, Reddit"
   },
   {
    "id": "finreport",
    "group": "proj",
-   "skills": [
-    "modeling",
-    "data"
-   ],
    "year": "2026",
-   "color": "#c2143b",
-   "country": "Hi Inov",
+   "name": "Financial reporting system",
+   "head": "One view of the whole portfolio.",
+   "img": "finreport.svg",
+   "body": "<p>A fund needs a clear view of how every company in its portfolio is doing. But the financials sit across many companies and many data points, so building that view by hand is slow.</p><p>I built a reporting file that pulls the financials of each company and rolls them up by month, quarter and year, so the whole portfolio shows up in one place.</p>",
+   "stack": "Excel",
    "origin": {
     "id": "hiinov",
     "name": "Hi Inov"
-   },
-   "name": "Financial reporting system",
-   "kind": "Project",
-   "head": "One view of the whole portfolio.",
-   "lab": "What it is",
-   "body": "<p>A fund needs a clear view of how every company in its portfolio is doing. But the financials sit across many companies and many data points, so building that view by hand is slow.</p><p>I built a reporting file that pulls the financials of each company and rolls them up by month, quarter and year, so the whole portfolio shows up in one place.</p>",
-   "stack": "Excel",
-   "img": "finreport.svg"
+   }
   },
   {
    "id": "esglp",
    "group": "proj",
-   "skills": [
-    "data",
-    "building"
-   ],
    "year": "2025",
-   "color": "#db4536",
-   "country": "Ardian",
+   "name": "ESG / LP reporting automation",
+   "head": "The same data, reshaped for every investor.",
+   "img": "esglp.svg",
+   "body": "<p>Ardian collects a lot of ESG data each year, and because it puts its clients first, it sends that data back in the exact format each investor asks for. But every investor wants something different, and reshaping the data by hand for each one takes a long time.</p><p>I built an automation that takes the data and drops it into the right template for each investor, turning hours of work into a few clicks.</p>",
+   "stack": "Excel &middot; VBA",
    "origin": {
     "id": "ardian",
     "name": "Ardian"
-   },
-   "name": "ESG / LP reporting automation",
-   "kind": "Project",
-   "head": "The same data, reshaped for every investor.",
-   "lab": "What it is",
-   "body": "<p>Ardian collects a lot of ESG data each year, and because it puts its clients first, it sends that data back in the exact format each investor asks for. But every investor wants something different, and reshaping the data by hand for each one takes a long time.</p><p>I built an automation that takes the data and drops it into the right template for each investor, turning hours of work into a few clicks.</p>",
-   "stack": "Excel &middot; VBA",
-   "img": "esglp.svg"
+   }
   },
   {
    "id": "floodmarket",
    "group": "proj",
-   "skills": [
-    "gtm",
-    "data"
-   ],
    "year": "2024",
-   "color": "#2e7d32",
-   "country": "Voltus",
+   "name": "Flood the Zone",
+   "head": "The best leads, already at the top.",
+   "img": "floodmarket.svg",
+   "body": "<p>A sales team is only as good as the leads it spends time on, so it needs to know which clients to call first. But ranking leads well means weighing several things at once, and doing that by hand is slow and inconsistent.</p><p>I built a tool that scores and ranks leads by how likely a client is to shift their energy use, how much they use, their market, room to grow the account, and how fast the deal could close. The team opens it and the best leads are already at the top.</p>",
+   "stack": "Google Sheets &middot; Apps Script",
    "origin": {
     "id": "voltus",
     "name": "Voltus"
-   },
-   "name": "Flood the Zone",
-   "kind": "Project",
-   "head": "The best leads, already at the top.",
-   "lab": "What it is",
-   "body": "<p>A sales team is only as good as the leads it spends time on, so it needs to know which clients to call first. But ranking leads well means weighing several things at once, and doing that by hand is slow and inconsistent.</p><p>I built a tool that scores and ranks leads by how likely a client is to shift their energy use, how much they use, their market, room to grow the account, and how fast the deal could close. The team opens it and the best leads are already at the top.</p>",
-   "stack": "Google Sheets &middot; Apps Script",
-   "img": "floodmarket.svg"
+   }
   },
   {
    "id": "dealflow",
    "group": "proj",
-   "skills": [
-    "building",
-    "data"
-   ],
    "year": "2026",
-   "color": "#c2143b",
-   "country": "Hi Inov",
+   "name": "Dealflow treatment tool",
+   "head": "Inbound deals logged in seconds.",
+   "img": "dealflow.svg",
+   "body": "<p>A fund receives a lot of inbound deals, from banks, other VCs and founders directly. But logging each one in the CRM means entering around fifteen data points by hand, which eats time and money.</p><p>I built a tool that reads the inbound email, pulls out the data, and writes it straight into the CRM, so deals get logged in seconds.</p>",
+   "stack": "Apps Script &middot; Claude",
    "origin": {
     "id": "hiinov",
     "name": "Hi Inov"
-   },
-   "name": "Dealflow treatment tool",
-   "kind": "Project",
-   "head": "Inbound deals logged in seconds.",
-   "lab": "What it is",
-   "body": "<p>A fund receives a lot of inbound deals, from banks, other VCs and founders directly. But logging each one in the CRM means entering around fifteen data points by hand, which eats time and money.</p><p>I built a tool that reads the inbound email, pulls out the data, and writes it straight into the CRM, so deals get logged in seconds.</p>",
-   "stack": "Apps Script &middot; Claude",
-   "img": "dealflow.svg"
+   }
   },
   {
    "id": "oppanalyzer",
    "group": "proj",
-   "skills": [
-    "building",
-    "diligence"
-   ],
    "year": "2026",
-   "color": "#c2143b",
-   "country": "Hi Inov",
+   "name": "Opportunity Analyzer",
+   "head": "A one-page read on any new deal.",
+   "img": "oppanalyzer.svg",
+   "body": "<p>Analysts see far more opportunities than they invest in, and the goal is to spend time with founders, not on sorting. But most opportunities are not a fit, and qualifying each one by hand is slow.</p><p>I built a Claude skill that takes a pitch deck and returns a one-page summary with the essentials, then flags where the company does not match the fund's thesis, so less time goes to qualifying and more to the deals that matter.</p>",
+   "stack": "Claude skill",
    "origin": {
     "id": "hiinov",
     "name": "Hi Inov"
-   },
-   "name": "Opportunity Analyzer",
-   "kind": "Project",
-   "head": "A one-page read on any new deal.",
-   "lab": "What it is",
-   "body": "<p>Analysts see far more opportunities than they invest in, and the goal is to spend time with founders, not on sorting. But most opportunities are not a fit, and qualifying each one by hand is slow.</p><p>I built a Claude skill that takes a pitch deck and returns a one-page summary with the essentials, then flags where the company does not match the fund's thesis, so less time goes to qualifying and more to the deals that matter.</p>",
-   "stack": "Claude skill",
-   "img": "oppanalyzer.svg"
+   }
   },
   {
-   "id": "escp",
-   "group": "edu",
-   "year": "2027",
-   "color": "#240084",
-   "country": "Berlin / Paris",
-   "link": "https://escp.eu",
-   "name": "ESCP Business School",
-   "kind": "Education",
-   "head": "Master in Management, Programme Grande &Eacute;cole.",
-   "tag": "exp. 2027",
-   "lab": "Details",
-   "subs": [
-    "adsproject"
-   ],
-   "subsLab": "Applied Data Science",
-   "img": "img/escp.jpg",
-   "body": "<ul style=\"list-style:none\"><li>Ranked 4th worldwide</li><li>GMAT 700 (top 14%) &middot; GPA 3.7/4</li><li>Class Representative, Master 1 cohort</li><li>Final year, while working at Alice &amp; Bob</li></ul>",
-   "stack": ""
-  },
-  {
-   "id": "concordia",
-   "group": "edu",
-   "year": "2023",
-   "color": "#912338",
-   "country": "Montreal, CA",
-   "link": "https://www.concordia.ca/jmsb.html",
-   "name": "John Molson School of Business",
-   "kind": "Education",
-   "head": "Concordia University, Bachelor of Commerce, Finance",
-   "tag": "3 yrs",
-   "lab": "Details",
-   "img": "img/concordia.jpg",
-   "body": "<ul style=\"list-style:none\"><li>Focus on Financial Engineering</li><li>Studied quantitative, technical, fundamental and qualitative analysis</li></ul>",
-   "stack": ""
-  },
-  {
-   "id": "smu",
-   "group": "edu",
-   "year": "2023",
-   "color": "#0a2240",
-   "country": "Singapore",
-   "link": "https://business.smu.edu.sg",
-   "name": "Singapore Management University",
-   "kind": "Education",
-   "head": "Exchange, Lee Kong Chian School of Business",
-   "tag": "4 mo",
-   "lab": "Details",
-   "img": "img/smu.jpg",
-   "body": "<ul style=\"list-style:none\"><li>Banking and finance, advanced portfolio management, analysis of derivative securities, and corporate strategy</li></ul>",
-   "stack": ""
-  },
-  {
-   "id": "melizan",
-   "group": "edu",
-   "year": "2020",
-   "color": "#ffc400",
-   "country": "Marseille, FR",
-   "link": "https://www.lycee-paul-melizan.com",
-   "name": "Lyc&eacute;e Paul M&eacute;lizan",
-   "kind": "Education",
-   "head": "French Baccalaur&eacute;at, Econ and Social Sciences",
-   "tag": "2020",
-   "lab": "Details",
-   "img": "img/melizan.jpg",
-   "body": "<p>Highest Honors, 1st in class.</p>",
-   "stack": ""
-  },
-  {
-   "id": "swim",
-   "group": "int",
-   "year": "",
-   "color": "#3b9ad1",
-   "country": "",
-   "name": "Swimming",
-   "kind": "Interest",
-   "head": "Ten years, competitive.",
-   "lab": "",
-   "body": "<p>National and regional competitive swimmer for ten years.</p>",
-   "stack": ""
-  },
-  {
-   "id": "archi",
-   "group": "int",
-   "year": "",
-   "color": "#8a8a8a",
-   "country": "",
-   "name": "Architecture",
-   "kind": "Interest",
-   "head": "A standing interest.",
-   "lab": "",
-   "body": "<p>A long-standing interest in architecture.</p>",
-   "stack": ""
-  },
-  {
-   "id": "row",
-   "group": "int",
-   "year": "",
-   "color": "#e8531a",
-   "country": "",
-   "name": "Rowing",
-   "kind": "Interest",
-   "head": "Intermediate level.",
-   "lab": "",
-   "body": "<p>Rowing at an intermediate level.</p>",
-   "stack": ""
-  },
-  {
+   "id": "learnsys",
    "group": "proj",
    "year": "2026",
-   "kind": "Project",
-   "country": "Personal",
-   "id": "learnsys",
    "name": "Learning system",
    "head": "From a course or a single word to a flashcard.",
    "img": "learnsys.svg",
-   "stack": "Claude skills, Notion, Anki, Raycast, OpenAI",
-   "body": "<p>Anki is a flashcard app that shows you each card right before you'd forget it, which is what makes it work. But adding cards is a hassle, and a card about something you never really understood is only a sentence to memorize.</p><p>My system starts from a subject or from a word. For a subject, it writes a course as a story and saves it in Notion, with answers to the questions I ask while reading. The cards are made from that text, and each one must trace back to a passage of it. For a word, I select it and run a shortcut that detects the language, translates between English and French, finds a definition and creates the card.</p>"
+   "body": "<p>Anki is a flashcard app that shows you each card right before you'd forget it, which is what makes it work. But adding cards is a hassle, and a card about something you never really understood is only a sentence to memorize.</p><p>My system starts from a subject or from a word. For a subject, it writes a course as a story and saves it in Notion, with answers to the questions I ask while reading. The cards are made from that text, and each one must trace back to a passage of it. For a word, I select it and run a shortcut that detects the language, translates between English and French, finds a definition and creates the card.</p>",
+   "stack": "Claude skills, Notion, Anki, Raycast, OpenAI"
   },
   {
+   "id": "memory",
    "group": "proj",
    "year": "2026",
-   "kind": "Project",
-   "country": "Personal",
-   "id": "memory",
    "name": "Project memory",
    "head": "Each conversation with Claude continues the last one.",
    "img": "memory.svg",
-   "stack": "Claude skills, Notion, GitHub",
-   "body": "<p>I start many short conversations with Claude on the same project, on purpose, because a new one is less influenced by how I framed things last time. The cost is that decisions and open questions end up scattered.</p><p>I designed a system where each fact has one home in Notion: the project's page for what stays true, and a journal for what was decided and when. Claude reads them at the start of a session and updates them at the end. Once a week, another skill looks for outdated or duplicated information and suggests fixes. It changes nothing until I agree.</p>"
+   "body": "<p>I start many short conversations with Claude on the same project, on purpose, because a new one is less influenced by how I framed things last time. The cost is that decisions and open questions end up scattered.</p><p>I designed a system where each fact has one home in Notion: the project's page for what stays true, and a journal for what was decided and when. Claude reads them at the start of a session and updates them at the end. Once a week, another skill looks for outdated or duplicated information and suggests fixes. It changes nothing until I agree.</p>",
+   "stack": "Claude skills, Notion, GitHub"
   },
   {
+   "id": "atelier",
    "group": "proj",
    "year": "2026",
-   "kind": "Project",
-   "country": "Pro bono",
-   "id": "atelier",
    "name": "Architect's workspace",
    "head": "A Claude set-up she can develop herself.",
    "img": "atelier.svg",
+   "body": "<p>An architect who works alone also does all of her own admin, and that repetitive work takes time away from her clients and from design.</p><p>I teach her to use Claude well enough to design her own processes. She has a workspace in Notion for her projects, contacts, tenders and decisions, and a skill that keeps it up to date. The instructions are in plain language, so that she understands each step and can change it herself. It is up and running.</p>",
+   "stack": "Claude skill, Notion",
    "origin": {
     "id": "probono",
     "name": "Pro bono",
     "label": "Part of my pro bono work"
-   },
-   "stack": "Claude skill, Notion",
-   "body": "<p>An architect who works alone also does all of her own admin, and that repetitive work takes time away from her clients and from design.</p><p>I teach her to use Claude well enough to design her own processes. She has a workspace in Notion for her projects, contacts, tenders and decisions, and a skill that keeps it up to date. The instructions are in plain language, so that she understands each step and can change it herself. It is up and running.</p>"
+   }
   },
   {
+   "id": "ahconcert",
    "group": "proj",
    "year": "2026",
-   "kind": "Project",
-   "country": "Pro bono",
-   "id": "ahconcert",
    "name": "AH! concert agent",
    "head": "Booking records, filled in by describing a call.",
    "img": "ahconcert.svg",
+   "body": "<p>A band that finds its own concerts has to keep track of every venue, contact and quote. Musicians rarely want to fill in a form after each call.</p><p>I designed an agent for the band AH!. A musician describes the call, often by dictating it, and the agent writes the contact, the conversation and the next step into the band's Notion. If it is not sure who the person is, it asks before writing, because I decided that a wrong record costs more than an incomplete one. It is up and running.</p>",
+   "stack": "Claude skill, Notion",
    "origin": {
     "id": "probono",
     "name": "Pro bono",
     "label": "Part of my pro bono work"
+   }
+  },
+  {
+   "id": "hiring",
+   "group": "proj",
+   "year": "2026",
+   "name": "Hiring process",
+   "head": "From the decision to hire to the budget.",
+   "img": "hiring.svg",
+   "stack": "Excel",
+   "origin": {
+    "id": "alicebob",
+    "name": "Alice &amp; Bob"
    },
-   "stack": "Claude skill, Notion",
-   "body": "<p>A band that finds its own concerts has to keep track of every venue, contact and quote. Musicians rarely want to fill in a form after each call.</p><p>I designed an agent for the band AH!. A musician describes the call, often by dictating it, and the agent writes the contact, the conversation and the next step into the band's Notion. If it is not sure who the person is, it asks before writing, because I decided that a wrong record costs more than an incomplete one. It is up and running.</p>"
+   "body": "<p>Hiring someone starts with a decision. Then the role, the missions and the salary have to be defined, and finance has to plan the pay and the budget. A lot of time went into copying the same information from one file to another.</p><p>At Alice &amp; Bob, I mapped this process from start to end, redesigned it, and connected the Excel files behind it. Information is now entered once and reaches finance without being retyped. HR and finance use it today.</p>"
   }
  ],
  "THESES": {
